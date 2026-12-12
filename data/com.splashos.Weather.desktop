@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Weather
+Comment=The weather now and in the coming days
+Exec=splash-weather
+Icon=com.splashos.Weather
+Terminal=false
+Categories=GTK;Utility;
+Keywords=forecast;rain;temperature;wind;sun;
+StartupNotify=true

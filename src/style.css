@@ -1,0 +1,15 @@
+.now { color: white; border-radius: 18px; padding: 24px; }
+.now .temperature { font-size: 58pt; font-weight: 200; }
+.now .condition { font-size: 15pt; font-weight: 600; }
+.now .fine { opacity: 0.85; }
+.sky-day { background: linear-gradient(160deg, #1c6fd8, #58aef5); }
+.sky-night { background: linear-gradient(160deg, #0d1638, #35407c); }
+.sky-grey { background: linear-gradient(160deg, #4b6079, #7c93ab); }
+.sky-grey-night { background: linear-gradient(160deg, #1c2533, #3e4c61); }
+.sky-snow { background: linear-gradient(160deg, #54779c, #8fb0cc); }
+.sky-storm { background: linear-gradient(160deg, #2a2a40, #5b5470); }
+.rain { color: var(--accent-color); font-size: 9pt; font-weight: 600; }
+.numeric, .now .temperature { font-feature-settings: "tnum"; }
+.side-temperature { font-size: 15pt; font-weight: 300; }
+.range-low { opacity: 0.6; }
+.detail { padding: 12px 14px; }
